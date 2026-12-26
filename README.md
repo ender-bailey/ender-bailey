@@ -8,3 +8,7 @@
 - Always learning, and eager to learn more.
 
 Connect with me on linkedin (https://www.linkedin.com/in/ender-bailey/), or email me at ender.bailey@gmail.com
+
+Note: All projects that use AI assistance are strictly labelled as such, and I don't want full credit for any AI-driven discoveries.
+I'm interested in improving how I work with AI and improving my own systems-thinking and product management abilities.
+I don't support "delegating my learning" to AI.
